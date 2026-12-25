@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f5f6ff;
+    color: #252542;
+}
+
+header {
+    background: white;
+    padding: 20px 5%;
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.logo {
+    color: #6545d4;
+    font-size: 27px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    color: #6545d4;
+}
+
+.hero {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    padding: 65px 10%;
+    background: linear-gradient(120deg, #f0edff, #e4eaff);
+}
+
+.hero-content {
+    max-width: 850px;
+    animation: appear 1s ease;
+}
+
+.intro {
+    color: #6545d4;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+.hero h1 span {
+    color: #6545d4;
+}
+
+.hero h2 {
+    font-size: 23px;
+    margin-bottom: 12px;
+    color: #35305a;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.8;
+    color: #555;
+}
+
+.hero h2:not(:first-child) {
+    margin-top: 12px;
+}
+
+.buttons {
+    margin-top: 30px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 13px 25px;
+    background: #6545d4;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    margin-right: 12px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #4525ad;
+    transform: translateY(-3px);
+}
+
+.secondary {
+    background: transparent;
+    color: #6545d4;
+    border: 2px solid #6545d4;
+}
+
+.secondary:hover {
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #252542;
+    color: white;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media(max-width: 768px) {
+    nav {
+        flex-direction: column;
+    }
+
+    nav ul {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 34px;
+    }
+
+    .hero {
+        padding: 40px 7%;
+    }
+}
